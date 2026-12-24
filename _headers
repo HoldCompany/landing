@@ -1,0 +1,16 @@
+# CORS for hosted fonts. Trailing wildcards cover nested files
+# such as /assets/fonts/holdco-serif/woff2/*.woff2 and CSS.
+/assets/fonts/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*/*/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cache-Control: public, max-age=31536000, immutable

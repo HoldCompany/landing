@@ -1,0 +1,45 @@
+/* HoldCo Serif — static upright weights 300–700. No italic. */
+@font-face {
+  font-family: "HoldCo Serif";
+  src: url("./woff2/HoldCoSerif-Light.woff2") format("woff2"),
+       url("./ttf/HoldCoSerif-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "HoldCo Serif";
+  src: url("./woff2/HoldCoSerif-Regular.woff2") format("woff2"),
+       url("./ttf/HoldCoSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "HoldCo Serif";
+  src: url("./woff2/HoldCoSerif-Medium.woff2") format("woff2"),
+       url("./ttf/HoldCoSerif-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "HoldCo Serif";
+  src: url("./woff2/HoldCoSerif-SemiBold.woff2") format("woff2"),
+       url("./ttf/HoldCoSerif-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "HoldCo Serif";
+  src: url("./woff2/HoldCoSerif-Bold.woff2") format("woff2"),
+       url("./ttf/HoldCoSerif-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
