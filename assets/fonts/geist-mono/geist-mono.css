@@ -1,0 +1,180 @@
+/* Geist Mono v1.10.0 — variable + static weights 100–900, roman and italic. */
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Variable.woff2") format("woff2"),
+       url("./ttf/GeistMono-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Italic-Variable.woff2") format("woff2"),
+       url("./ttf/GeistMono-Italic-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Thin.woff2") format("woff2"),
+       url("./ttf/GeistMono-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-ThinItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-ExtraLight.woff2") format("woff2"),
+       url("./ttf/GeistMono-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-ExtraLightItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Light.woff2") format("woff2"),
+       url("./ttf/GeistMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-LightItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Regular.woff2") format("woff2"),
+       url("./ttf/GeistMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Italic.woff2") format("woff2"),
+       url("./ttf/GeistMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Medium.woff2") format("woff2"),
+       url("./ttf/GeistMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-MediumItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-SemiBold.woff2") format("woff2"),
+       url("./ttf/GeistMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-SemiBoldItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Bold.woff2") format("woff2"),
+       url("./ttf/GeistMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-BoldItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-ExtraBold.woff2") format("woff2"),
+       url("./ttf/GeistMono-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-ExtraBoldItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-Black.woff2") format("woff2"),
+       url("./ttf/GeistMono-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./woff2/GeistMono-BlackItalic.woff2") format("woff2"),
+       url("./ttf/GeistMono-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

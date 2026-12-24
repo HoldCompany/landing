@@ -1,0 +1,180 @@
+/* Geist (Sans) v1.10.0 — variable + static weights 100–900, roman and italic. */
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Variable.woff2") format("woff2"),
+       url("./ttf/Geist-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Italic-Variable.woff2") format("woff2"),
+       url("./ttf/Geist-Italic-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Thin.woff2") format("woff2"),
+       url("./ttf/Geist-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-ThinItalic.woff2") format("woff2"),
+       url("./ttf/Geist-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-ExtraLight.woff2") format("woff2"),
+       url("./ttf/Geist-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-ExtraLightItalic.woff2") format("woff2"),
+       url("./ttf/Geist-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Light.woff2") format("woff2"),
+       url("./ttf/Geist-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-LightItalic.woff2") format("woff2"),
+       url("./ttf/Geist-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Regular.woff2") format("woff2"),
+       url("./ttf/Geist-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Italic.woff2") format("woff2"),
+       url("./ttf/Geist-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Medium.woff2") format("woff2"),
+       url("./ttf/Geist-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-MediumItalic.woff2") format("woff2"),
+       url("./ttf/Geist-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-SemiBold.woff2") format("woff2"),
+       url("./ttf/Geist-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-SemiBoldItalic.woff2") format("woff2"),
+       url("./ttf/Geist-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Bold.woff2") format("woff2"),
+       url("./ttf/Geist-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-BoldItalic.woff2") format("woff2"),
+       url("./ttf/Geist-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-ExtraBold.woff2") format("woff2"),
+       url("./ttf/Geist-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-ExtraBoldItalic.woff2") format("woff2"),
+       url("./ttf/Geist-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-Black.woff2") format("woff2"),
+       url("./ttf/Geist-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./woff2/Geist-BlackItalic.woff2") format("woff2"),
+       url("./ttf/Geist-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
